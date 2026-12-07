@@ -1,0 +1,6 @@
+{
+  "name": "ZAYRAH — Luxury Pakistani Fashion",
+  "description": "Contemporary Pakistani luxury ready-to-wear, festive couture, tailored menswear, and handcrafted shawls with nationwide delivery and Cash on Delivery across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
